@@ -1,0 +1,12 @@
+[submodule "upstream/openclaw"]
+	path = upstream/openclaw
+	url = https://github.com/openclaw/openclaw.git
+	shallow = true
+[submodule "upstream/codex"]
+	path = upstream/codex
+	url = https://github.com/openai/codex.git
+	shallow = true
+[submodule "upstream/openai-python"]
+	path = upstream/openai-python
+	url = https://github.com/openai/openai-python.git
+	shallow = true
