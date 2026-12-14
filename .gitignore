@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.m4a
+*.wav
+*.ogg
+*.mp3
+*.webm
+local/
